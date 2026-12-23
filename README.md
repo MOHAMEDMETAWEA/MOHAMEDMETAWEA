@@ -9,7 +9,7 @@ LLMs • RAG • Agents • Computer Vision <br>
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:mm3796703@gmail.com">
+<a href="mailto:mohamedmostafametawea@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white"/>
 </a>
 
@@ -32,6 +32,11 @@ AI/ML engineer and Communication & Electronics Engineering graduate. I build Gen
 
 ## Experience
 
+### Technical Support Engineer, Telecom Egypt (WE)
+*Apr 2026 - Present*
+- Diagnose and resolve connectivity faults on routers, ONTs and DSL modems for a national operator, remotely and on customer site visits
+- Work end to end in BSS, ASSIA and the trouble-ticketing systems, from diagnosis through provisioning to closure
+
 ### Machine Learning Intern, Cellula Technologies
 - Worked on ML models for industrial use cases
 - Deployed models as **REST APIs** using Flask for real-time inference
@@ -52,13 +57,13 @@ AI/ML engineer and Communication & Electronics Engineering graduate. I build Gen
 
 ## Featured Projects
 
-### MedAgent: bilingual clinical triage assistant (team project, DEPI)
+### MedAgent: bilingual clinical triage assistant
 `ReAct agent` `RAG` `pgvector` `FastAPI` `Next.js` `Docker`
 
 - **Problem:** help Arabic-speaking patients triage symptoms in plain language and hand a structured summary to a doctor
-- **My part:** I contributed to this team project; the repo documents the full system
-- **Validation:** the repo README reports a backend test suite and a knowledge-base-grounded, safety-gated design
-- Repo: [MedAgent](https://github.com/MOHAMEDMETAWEA/MedAgent)
+- **What I built:** the ReAct agent with 14 clinical tools, the pgvector retrieval layer, the red-flag detector and the hallucination verifier, covered by 305 backend tests.
+- **Validation:** 305 backend tests and a clinical case suite, plus the honest limitation that clinical sign-off and a clinic pilot are not done.
+- Project page: [MedAgent](https://mohamed-mostafa-metawea.vercel.app/projects/medagent) — the code is a private repository, available on request
 
 ### Face Recognition Attendance System (graduation project)
 `Python` `OpenCV` `CNNs` `Flask`
@@ -78,7 +83,7 @@ AI/ML engineer and Communication & Electronics Engineering graduate. I build Gen
 ### Heart Disease Risk Prediction
 `Python` `Scikit-learn` `Streamlit`
 
-- **What it does:** Streamlit app estimating heart-disease risk from 7 clinical parameters (logistic regression, random forest). A LightGBM/XGBoost version was built in the DEPI graduation team project.
+- **What it does:** Streamlit app estimating heart-disease risk from 7 clinical parameters (logistic regression, random forest). A LightGBM/XGBoost version was built for the DEPI graduation project.
 - Repo: [HeartDisease-Predictor](https://github.com/MOHAMEDMETAWEA/HeartDisease-Predictor)
 
 ### Comment Toxicity Detection
@@ -121,6 +126,8 @@ AI/ML engineer and Communication & Electronics Engineering graduate. I build Gen
 
 ## Connect
 
-📧 mm3796703@gmail.com  
+📧 mohamedmostafametawea@gmail.com  
+📱 +20 105 548 5561  
 🌐 https://www.linkedin.com/in/mohamed-mostafa-metawea  
 🌍 https://mohamed-mostafa-metawea.vercel.app
+
